@@ -9,7 +9,7 @@ import { getGuides } from '@/lib/content';
 import { ArrowRight, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'First Time Home Buyer? | South Florida Home Buying Guide',
+  title: 'South Florida Home Buying Guide | Elena Stazhkova',
   description:
     'How To Buy Your Dream Home Step By Step! Comprehensive guide on purchasing real estate in Miami and South Florida by licensed realtor Elena Stazhkova.',
   alternates: {

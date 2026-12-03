@@ -12,6 +12,7 @@ import {
   ArrowLeft,
   MessageCircle,
 } from 'lucide-react';
+import { trackEvent } from '@/components/AnalyticsTracker';
 
 interface QuizProps {
   quizData: any;
@@ -71,6 +72,14 @@ export default function SmartQuiz({ quizData, transitionData, lang }: QuizProps)
       });
 
       if (res.ok) {
+        trackEvent('generate_lead', {
+          currency: 'USD',
+          value: 1,
+          lang,
+          area: formData.area || 'unspecified',
+          budget: formData.budget || 'unspecified',
+          timeline: formData.timeline || 'unspecified',
+        });
         setIsSubmitted(true);
       } else {
         const err = await res.json();

@@ -9,7 +9,7 @@ import { getGuides } from '@/lib/content';
 import { ArrowRight, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '¿Compra de vivienda por primera vez? | Guía de compra en Florida',
+  title: 'Guía de compra de vivienda en Florida | Elena Stazhkova',
   description:
     '¡Cómo comprar la casa de sus sueños paso a paso! Guía completa para adquirir inmuebles en Miami por la agente de bienes raíces Elena Stazhkova.',
   alternates: {

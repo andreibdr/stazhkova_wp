@@ -1,13 +1,11 @@
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
+import AnalyticsTracker from '@/components/AnalyticsTracker';
 import './globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://stazhkova.com'),
-  title: {
-    default: 'Elena Stazhkova | Licensed Miami Real Estate Agent & Investment Consultant',
-    template: '%s | Elena Stazhkova Real Estate',
-  },
+  title: 'Elena Stazhkova | Licensed Miami Real Estate Agent & Investment Advisory',
   description:
     'Find your dream home or high-yield investment property in South Florida with Elena Stazhkova. Miami, Sunny Isles Beach, Aventura. License #3352133.',
   keywords: [
@@ -98,6 +96,7 @@ export default function RootLayout({
         />
       </head>
       <body className="antialiased min-h-screen flex flex-col bg-white">
+        <AnalyticsTracker />
         {children}
       </body>
     </html>
