@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description:
       'Watch latest video tours, property walkthroughs, market analytics, and neighborhood guides in South Florida.',
     url: 'https://stazhkova.com/video',
-    siteName: 'Elena Stazhkova Real Estate',
+    siteName: 'Elena Stazhkova — Real Estate Agent',
     locale: 'en_US',
     type: 'video.other',
     images: [{ url: 'https://stazhkova.com/images/elena.webp', width: 1200, height: 630 }],
@@ -84,7 +84,7 @@ export default async function VideoPage() {
             <div className="flex items-center gap-2 mb-2">
               <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-semibold bg-red-100 text-red-800 uppercase tracking-wider">
                 <YoutubeIcon className="w-3.5 h-3.5 text-red-600" />
-                Elena Stazhkova Real Estate TV
+                Elena Stazhkova — Miami Real Estate Video
               </span>
             </div>
             <h1 className="text-4xl sm:text-5xl font-extrabold text-[#31312c] tracking-tight">

@@ -98,7 +98,7 @@ export default function Footer({ lang }: FooterProps) {
             <div className="relative w-56 h-14 sm:w-60 sm:h-16">
               <Image
                 src="/images/logo_dark_transparent.webp"
-                alt="Elena Stazhkova Real Estate"
+                alt="Elena Stazhkova — Licensed Real Estate Agent"
                 fill
                 className="object-contain object-left"
               />
@@ -240,7 +240,7 @@ export default function Footer({ lang }: FooterProps) {
         {/* Copyright Centered */}
         <div className="pt-2 text-center text-xs text-gray-400">
           <p>
-            Copyright 2025-2026 | Elena Stazhkova Real Estate. All Rights Reserved | Made by{' '}
+            Copyright 2025-2026 | Elena Stazhkova. All Rights Reserved | Made by{' '}
             <a
               href="https://fewhands.com/"
               target="_blank"

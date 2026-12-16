@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description:
       'How To Buy Your Dream Home Step By Step! 7-step guide on purchasing real estate in Miami by realtor Elena Stazhkova.',
     url: 'https://stazhkova.com/guides',
-    siteName: 'Elena Stazhkova Real Estate',
+    siteName: 'Elena Stazhkova — Real Estate Agent',
     locale: 'en_US',
     type: 'website',
     images: [{ url: 'https://stazhkova.com/images/elena.webp', width: 1200, height: 630 }],

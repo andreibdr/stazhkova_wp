@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     description:
       'Inversiones inmobiliarias, casas de lujo y condominios en Miami, Sunny Isles Beach y Aventura. Asesoría integral. Licencia #3352133.',
     url: 'https://stazhkova.com/es',
-    siteName: 'Elena Stazhkova Real Estate',
+    siteName: 'Elena Stazhkova — Real Estate Agent',
     locale: 'es_ES',
     type: 'website',
     images: [

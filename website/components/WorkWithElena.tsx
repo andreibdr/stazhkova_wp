@@ -42,7 +42,7 @@ export default function WorkWithElena({ data }: WorkProps) {
             <div className="relative w-72 sm:w-80 lg:w-[400px] h-72 sm:h-80 lg:h-[400px] aspect-square rounded-full overflow-hidden shadow-2xl border-8 border-white bg-white">
               <Image
                 src="/images/image01.webp"
-                alt="Elena Stazhkova Real Estate"
+                alt="Elena Stazhkova — Licensed Real Estate Agent"
                 fill
                 className="object-cover object-center"
                 sizes="(max-width: 640px) 288px, (max-width: 1024px) 320px, 400px"

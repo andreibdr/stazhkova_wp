@@ -99,8 +99,8 @@ export default async function GuideArticlePage({ params }: Props) {
       url: baseUrl,
     },
     publisher: {
-      '@type': 'Organization',
-      name: 'Elena Stazhkova Real Estate',
+      '@type': 'Person',
+      name: 'Elena Stazhkova',
       url: baseUrl,
       logo: {
         '@type': 'ImageObject',

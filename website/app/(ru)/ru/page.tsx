@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     description:
       'Инвестиции и покупка квартир и домов в Майами, Sunny Isles Beach, Aventura. Полное сопровождение сделки и ипотека. Лицензия #3352133.',
     url: 'https://stazhkova.com/ru',
-    siteName: 'Elena Stazhkova Real Estate',
+    siteName: 'Elena Stazhkova — Real Estate Agent',
     locale: 'ru_RU',
     type: 'website',
     images: [

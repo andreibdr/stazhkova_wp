@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description:
       'Vea los últimos recorridos en video, visitas guiadas a propiedades y análisis de mercado en el sur de Florida por la agente Elena Stazhkova.',
     url: 'https://stazhkova.com/es/video',
-    siteName: 'Elena Stazhkova Real Estate',
+    siteName: 'Elena Stazhkova — Real Estate Agent',
     locale: 'es_ES',
     type: 'video.other',
     images: [{ url: 'https://stazhkova.com/images/elena.webp', width: 1200, height: 630 }],

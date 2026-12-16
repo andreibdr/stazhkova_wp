@@ -24,7 +24,7 @@ export const sharedMetadata: Metadata = {
     title: 'Elena Stazhkova | Miami Real Estate Agent',
     description:
       'Discover luxury and investment properties in South Florida. Expert guidance from licensed realtor Elena Stazhkova.',
-    siteName: 'Elena Stazhkova Real Estate',
+    siteName: 'Elena Stazhkova — Real Estate Agent',
     images: [
       {
         url: '/images/elena.webp',

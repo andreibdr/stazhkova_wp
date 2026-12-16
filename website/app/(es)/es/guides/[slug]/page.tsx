@@ -100,8 +100,8 @@ export default async function SpanishGuideArticlePage({ params }: Props) {
       url: `${baseUrl}/es`,
     },
     publisher: {
-      '@type': 'Organization',
-      name: 'Elena Stazhkova Real Estate',
+      '@type': 'Person',
+      name: 'Elena Stazhkova',
       url: baseUrl,
       logo: {
         '@type': 'ImageObject',

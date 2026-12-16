@@ -274,7 +274,7 @@ export default function AdminPage() {
             Панель управления
           </h1>
           <p className="text-sm text-center text-gray-500 mb-6 font-light">
-            Elena Stazhkova Real Estate CRM
+            Elena Stazhkova — Agent CRM
           </p>
 
           <form onSubmit={handleLoginSubmit} className="space-y-4">

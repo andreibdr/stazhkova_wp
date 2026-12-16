@@ -124,7 +124,7 @@ export default function Navbar({ lang, alternateUrls, onLangChange }: NavbarProp
             <div className="relative w-48 sm:w-60 h-12 sm:h-14">
               <Image
                 src="/images/logo_light_transparent.webp"
-                alt="Elena Stazhkova Real Estate"
+                alt="Elena Stazhkova — Licensed Real Estate Agent"
                 fill
                 sizes="(max-width: 640px) 192px, 240px"
                 className="object-contain object-left"

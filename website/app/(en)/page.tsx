@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     description:
       'Find your dream home or high-yield investment property in South Florida. Expert local guidance in Sunny Isles, Aventura, and Miami.',
     url: 'https://stazhkova.com',
-    siteName: 'Elena Stazhkova Real Estate',
+    siteName: 'Elena Stazhkova — Real Estate Agent',
     locale: 'en_US',
     type: 'website',
     images: [

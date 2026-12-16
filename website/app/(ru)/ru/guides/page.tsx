@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description:
       'Как купить дом мечты шаг за шагом! 7 шагов покупки квартиры и дома в Майами: ипотека, инспекция, офер, эскроу, закрытие сделки.',
     url: 'https://stazhkova.com/ru/guides',
-    siteName: 'Elena Stazhkova Real Estate',
+    siteName: 'Elena Stazhkova — Real Estate Agent',
     locale: 'ru_RU',
     type: 'website',
     images: [{ url: 'https://stazhkova.com/images/elena.webp', width: 1200, height: 630 }],

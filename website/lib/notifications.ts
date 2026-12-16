@@ -10,7 +10,7 @@ export interface NotificationResult {
 
 export async function sendLeadNotifications(lead: Lead): Promise<NotificationResult> {
   const settings = getSettings();
-  const summaryText = `🏠 Новый лид с сайта Elena Stazhkova Real Estate!
+  const summaryText = `🏠 Новый лид с сайта stazhkova.com!
 ---------------------------------------
 👤 Имя: ${lead.name}
 📞 Телефон: ${lead.phone || 'Не указан'}
@@ -27,7 +27,7 @@ export async function sendLeadNotifications(lead: Lead): Promise<NotificationRes
 <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; background-color: #ffffff;">
   <div style="background-color: #31312c; color: white; padding: 20px; text-align: center;">
     <h2 style="margin: 0; color: #20c063; font-size: 22px;">Новая заявка с сайта</h2>
-    <p style="margin: 5px 0 0 0; font-size: 14px; color: #d1d5db;">Elena Stazhkova Real Estate</p>
+    <p style="margin: 5px 0 0 0; font-size: 14px; color: #d1d5db;">Elena Stazhkova — Licensed Real Estate Agent</p>
   </div>
   <div style="padding: 24px;">
     <table style="width: 100%; border-collapse: collapse; font-size: 15px;">

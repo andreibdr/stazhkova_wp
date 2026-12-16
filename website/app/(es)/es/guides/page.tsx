@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description:
       '¡Cómo comprar la casa de sus sueños paso a paso! Guía completa para adquirir inmuebles en Miami por la agente Elena Stazhkova.',
     url: 'https://stazhkova.com/es/guides',
-    siteName: 'Elena Stazhkova Real Estate',
+    siteName: 'Elena Stazhkova — Real Estate Agent',
     locale: 'es_ES',
     type: 'website',
     images: [{ url: 'https://stazhkova.com/images/elena.webp', width: 1200, height: 630 }],
