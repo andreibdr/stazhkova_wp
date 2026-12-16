@@ -6,7 +6,7 @@ import { notFound } from 'next/navigation';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import QuickBar from '@/components/QuickBar';
-import { getGuideBySlug, getGuides } from '@/lib/content';
+import { getGuideBySlug, getGuides, trimMetaDescription, formatGuideSeoTitle } from '@/lib/content';
 import { ArrowLeft, MessageCircle, User, ShieldCheck } from 'lucide-react';
 
 interface Props {
@@ -50,16 +50,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const imageUrl = guide.image ? (guide.image.startsWith('http') ? guide.image : `${baseUrl}${guide.image}`) : undefined;
 
+  const metaDesc = trimMetaDescription(guide.excerpt);
+  const seoTitle = formatGuideSeoTitle(guide.title, 'Elena Stazhkova');
+
   return {
-    title: `${guide.title} | Guía Elena Stazhkova`,
-    description: guide.excerpt,
+    title: seoTitle,
+    description: metaDesc,
     alternates: {
       canonical: currentUrl,
       languages: Object.keys(languages).length > 0 ? languages : undefined,
     },
     openGraph: {
       title: guide.title,
-      description: guide.excerpt,
+      description: metaDesc,
       type: 'article',
       locale: 'es_US',
       url: currentUrl,
@@ -68,7 +71,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     twitter: {
       card: 'summary_large_image',
       title: guide.title,
-      description: guide.excerpt,
+      description: metaDesc,
       images: imageUrl ? [imageUrl] : undefined,
     },
   };
@@ -89,7 +92,7 @@ export default async function SpanishGuideArticlePage({ params }: Props) {
     description: guide.excerpt,
     image: guide.image ? `${baseUrl}${guide.image}` : undefined,
     datePublished: '2026-01-15T00:00:00Z',
-    dateModified: '2026-10-24T00:00:00Z',
+    dateModified: '2026-12-16T00:00:00Z',
     author: {
       '@type': 'Person',
       name: 'Elena Stazhkova',

@@ -15,6 +15,7 @@ export function middleware(request: NextRequest) {
     pathname.startsWith('/images') ||
     pathname === '/robots.txt' ||
     pathname === '/sitemap.xml' ||
+    pathname === '/llms.txt' ||
     pathname === '/favicon.ico' ||
     PUBLIC_FILE.test(pathname)
   ) {
@@ -47,9 +48,9 @@ export function middleware(request: NextRequest) {
       return NextResponse.next();
     }
 
-    // Never redirect search engine bots on root
+    // Never redirect search engine or AI crawlers on root
     const userAgent = request.headers.get('user-agent') || '';
-    if (/bot|crawler|spider|crawling|googlebot|bingbot|yandex/i.test(userAgent)) {
+    if (/bot|crawler|spider|crawling|googlebot|bingbot|yandex|chatgpt|grok|anthropic|perplexity|oai-searchbot/i.test(userAgent)) {
       return NextResponse.next();
     }
 

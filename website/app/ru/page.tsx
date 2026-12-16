@@ -10,6 +10,7 @@ import WhatNext from '@/components/WhatNext';
 import GuidesPreview from '@/components/GuidesPreview';
 import QuickBar from '@/components/QuickBar';
 import Footer from '@/components/Footer';
+import HomeFaqSchema from '@/components/HomeFaqSchema';
 import { getSiteContent, getAllReviews, getGuides } from '@/lib/content';
 
 export const metadata: Metadata = {
@@ -70,6 +71,7 @@ export default async function RussianHomePage() {
         <GuidesPreview guides={guides} lang={lang} />
       </main>
       <QuickBar lang={lang} />
+      <HomeFaqSchema lang={lang} />
       <Footer lang={lang} />
     </>
   );

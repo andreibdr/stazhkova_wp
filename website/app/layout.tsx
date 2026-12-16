@@ -74,8 +74,13 @@ export default function RootLayout({
   const GA_MEASUREMENT_ID = 'G-N6P5WS49CY';
 
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var p=location.pathname;document.documentElement.lang=p.indexOf('/ru')===0?'ru':p.indexOf('/es')===0?'es':'en';})();`,
+          }}
+        />
         <Script
           strategy="afterInteractive"
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}

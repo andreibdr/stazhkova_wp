@@ -9,7 +9,17 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/admin', '/api/'],
       },
       {
-        userAgent: ['GPTBot', 'Google-Extended', 'ClaudeBot', 'PerplexityBot', 'Applebot-Extended', 'Grok'],
+        userAgent: [
+          'GPTBot',
+          'OAI-SearchBot',
+          'ChatGPT-User',
+          'Google-Extended',
+          'ClaudeBot',
+          'anthropic-ai',
+          'PerplexityBot',
+          'Applebot-Extended',
+          'Grok',
+        ],
         allow: '/',
       },
     ],

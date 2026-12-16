@@ -219,7 +219,34 @@ export function formatGuideContent(content: string): string {
     }
   );
 
+  // 4. Promote bold section lead-ins to semantic <h2> for SEO & GEO chunking
+  html = html.replace(
+    /<p>\s*<strong>([^<]{3,140})<\/strong>\s*<br\s*\/?>\s*([\s\S]*?)<\/p>/gi,
+    '<h2 class="text-xl sm:text-2xl font-bold text-[#31312c] mt-8 mb-3">$1</h2>\n<p>$2</p>'
+  );
+
+  // 5. Promote standalone bold heading paragraphs to semantic <h2>
+  html = html.replace(
+    /<p>\s*<strong>([^<]{3,140})<\/strong>\s*<\/p>/gi,
+    '<h2 class="text-xl sm:text-2xl font-bold text-[#31312c] mt-8 mb-3">$1</h2>'
+  );
+
   return html;
+}
+
+export function trimMetaDescription(text: string, maxLen = 158): string {
+  if (!text) return '';
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  return (lastSpace > 100 ? cut.slice(0, lastSpace) : cut).replace(/[.,;:\s-]+$/, '') + '…';
+}
+
+export function formatGuideSeoTitle(title: string, suffix: string): string {
+  const full = `${title} | ${suffix}`;
+  if (full.length <= 75) return full;
+  return title;
 }
 
 export function getGuides(lang?: string): Guide[] {

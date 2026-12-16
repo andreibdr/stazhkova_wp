@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { usePathname } from 'next/navigation';
 
 declare global {
   interface Window {
@@ -15,6 +16,17 @@ export function trackEvent(eventName: string, params?: Record<string, unknown>) 
 }
 
 export default function AnalyticsTracker() {
+  const pathname = usePathname();
+
+  useEffect(() => {
+    if (!pathname) return;
+    document.documentElement.lang = pathname.startsWith('/ru')
+      ? 'ru'
+      : pathname.startsWith('/es')
+      ? 'es'
+      : 'en';
+  }, [pathname]);
+
   useEffect(() => {
     const handleClick = (e: MouseEvent) => {
       const target = e.target as HTMLElement | null;
