@@ -1,9 +1,6 @@
 import type { Metadata, Viewport } from 'next';
-import Script from 'next/script';
-import AnalyticsTracker from '@/components/AnalyticsTracker';
-import './globals.css';
 
-export const metadata: Metadata = {
+export const sharedMetadata: Metadata = {
   metadataBase: new URL('https://stazhkova.com'),
   title: 'Elena Stazhkova | Licensed Miami Real Estate Agent & Investment Advisory',
   description:
@@ -60,50 +57,8 @@ export const metadata: Metadata = {
   },
 };
 
-export const viewport: Viewport = {
+export const sharedViewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   themeColor: '#20c063',
 };
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  const GA_MEASUREMENT_ID = 'G-N6P5WS49CY';
-
-  return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){var p=location.pathname;document.documentElement.lang=p.indexOf('/ru')===0?'ru':p.indexOf('/es')===0?'es':'en';})();`,
-          }}
-        />
-        <Script
-          strategy="afterInteractive"
-          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-        />
-        <Script
-          id="google-analytics"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', '${GA_MEASUREMENT_ID}', {
-                page_path: window.location.pathname,
-              });
-            `,
-          }}
-        />
-      </head>
-      <body className="antialiased min-h-screen flex flex-col bg-white">
-        <AnalyticsTracker />
-        {children}
-      </body>
-    </html>
-  );
-}

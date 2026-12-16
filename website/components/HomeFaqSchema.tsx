@@ -1,8 +1,30 @@
 import React from 'react';
+import { ChevronDown, HelpCircle } from 'lucide-react';
 
 interface HomeFaqSchemaProps {
   lang: 'en' | 'ru' | 'es';
 }
+
+const SECTION_COPY: Record<
+  'en' | 'ru' | 'es',
+  { badge: string; title: string; subtitle: string }
+> = {
+  en: {
+    badge: 'FAQ',
+    title: 'Frequently Asked Questions',
+    subtitle: 'Clear answers on Florida mortgages, condo HOA laws, remote closings, and service areas.',
+  },
+  ru: {
+    badge: 'Частые вопросы',
+    title: 'Ответы на главные вопросы покупателей',
+    subtitle: 'Коротко и по делу об ипотеке без SSN, законах HOA/SIRS, удалённых сделках и районах работы.',
+  },
+  es: {
+    badge: 'Preguntas frecuentes',
+    title: 'Preguntas Frecuentes sobre Comprar en Florida',
+    subtitle: 'Respuestas claras sobre hipotecas sin SSN, leyes de condominios (SB 4-D / SIRS) y cierre remoto.',
+  },
+};
 
 const FAQ_DATA: Record<'en' | 'ru' | 'es', { q: string; a: string }[]> = {
   en: [
@@ -63,6 +85,7 @@ const FAQ_DATA: Record<'en' | 'ru' | 'es', { q: string; a: string }[]> = {
 
 export default function HomeFaqSchema({ lang }: HomeFaqSchemaProps) {
   const items = FAQ_DATA[lang];
+  const copy = SECTION_COPY[lang];
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -77,9 +100,42 @@ export default function HomeFaqSchema({ lang }: HomeFaqSchemaProps) {
   };
 
   return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
+    <section id="faq" className="py-14 sm:py-20 bg-white border-t border-gray-100">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-10 sm:mb-12">
+          <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 uppercase tracking-wider mb-3">
+            <HelpCircle className="w-3.5 h-3.5" />
+            {copy.badge}
+          </span>
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-[#31312c] tracking-tight">
+            {copy.title}
+          </h2>
+          <p className="mt-2.5 text-sm sm:text-base text-gray-600 font-light max-w-2xl mx-auto">
+            {copy.subtitle}
+          </p>
+        </div>
+
+        <div className="space-y-3.5">
+          {items.map((item, idx) => (
+            <details
+              key={idx}
+              className="group rounded-2xl border border-gray-200 bg-[#f7fbfc]/60 open:bg-white open:border-emerald-300 open:shadow-md transition-all"
+            >
+              <summary className="flex items-center justify-between gap-4 cursor-pointer list-none px-5 sm:px-6 py-4 sm:py-5 text-left font-bold text-sm sm:text-base text-[#31312c] select-none [&::-webkit-details-marker]:hidden">
+                <span>{item.q}</span>
+                <ChevronDown className="w-5 h-5 text-emerald-600 shrink-0 transition-transform duration-200 group-open:rotate-180" />
+              </summary>
+              <div className="px-5 sm:px-6 pb-5 pt-0 text-sm sm:text-base text-gray-700 font-light leading-relaxed border-t border-gray-100/80 mt-1 pt-3.5">
+                {item.a}
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }

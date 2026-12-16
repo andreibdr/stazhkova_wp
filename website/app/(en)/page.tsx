@@ -14,11 +14,11 @@ import HomeFaqSchema from '@/components/HomeFaqSchema';
 import { getSiteContent, getAllReviews, getGuides } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'Елена Стажкова | Риелтор в Майами и Южной Флориде | Подбор недвижимости',
+  title: 'Elena Stazhkova | Licensed Miami Real Estate Agent & Investment Advisory',
   description:
-    'Лицензированный агент по недвижимости в Майами Елена Стажкова. 15+ лет опыта в инвестициях. Покупка квартир и домов в Sunny Isles Beach, Aventura, Brickell. Лицензия #3352133.',
+    'Find your dream home or high-yield investment property in South Florida with Elena Stazhkova. Miami, Sunny Isles Beach, Aventura. License #3352133.',
   alternates: {
-    canonical: 'https://stazhkova.com/ru',
+    canonical: 'https://stazhkova.com',
     languages: {
       en: 'https://stazhkova.com',
       ru: 'https://stazhkova.com/ru',
@@ -27,33 +27,33 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Елена Стажкова | Лицензированный риелтор в Майами и Южной Флориде',
+    title: 'Elena Stazhkova | Licensed Miami Real Estate Agent & Investment Advisory',
     description:
-      'Инвестиции и покупка квартир и домов в Майами, Sunny Isles Beach, Aventura. Полное сопровождение сделки и ипотека. Лицензия #3352133.',
-    url: 'https://stazhkova.com/ru',
+      'Find your dream home or high-yield investment property in South Florida. Expert local guidance in Sunny Isles, Aventura, and Miami.',
+    url: 'https://stazhkova.com',
     siteName: 'Elena Stazhkova Real Estate',
-    locale: 'ru_RU',
+    locale: 'en_US',
     type: 'website',
     images: [
       {
         url: 'https://stazhkova.com/images/elena.webp',
         width: 1200,
         height: 630,
-        alt: 'Елена Стажкова — риелтор в Майами',
+        alt: 'Elena Stazhkova - Real Estate Agent Miami',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Елена Стажкова | Риелтор в Майами',
+    title: 'Elena Stazhkova | Miami Real Estate Agent',
     description:
-      'Покупка квартир и домов в Майами и Южной Флориде. Лицензированный риелтор #3352133.',
+      'Luxury and investment properties in South Florida. Licensed realtor Elena Stazhkova.',
     images: ['https://stazhkova.com/images/elena.webp'],
   },
 };
 
-export default async function RussianHomePage() {
-  const lang = 'ru';
+export default async function HomePage() {
+  const lang = 'en';
   const content = getSiteContent(lang);
   const reviews = getAllReviews(false);
   const guides = getGuides(lang);
@@ -69,9 +69,9 @@ export default async function RussianHomePage() {
         <AboutSection data={content.about_elena} />
         <WhatNext data={content.what_next} />
         <GuidesPreview guides={guides} lang={lang} />
+        <HomeFaqSchema lang={lang} />
       </main>
       <QuickBar lang={lang} />
-      <HomeFaqSchema lang={lang} />
       <Footer lang={lang} />
     </>
   );

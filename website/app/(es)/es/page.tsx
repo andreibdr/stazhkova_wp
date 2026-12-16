@@ -14,11 +14,11 @@ import HomeFaqSchema from '@/components/HomeFaqSchema';
 import { getSiteContent, getAllReviews, getGuides } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'Elena Stazhkova | Licensed Miami Real Estate Agent & Investment Advisory',
+  title: 'Elena Stazhkova | Agente Inmobiliaria en Miami | Bienes Raíces Florida',
   description:
-    'Find your dream home or high-yield investment property in South Florida with Elena Stazhkova. Miami, Sunny Isles Beach, Aventura. License #3352133.',
+    'Encuentre la casa de sus sueños en el sur de Florida con Elena Stazhkova. Miami, Sunny Isles Beach, Aventura. Licencia de Florida #3352133.',
   alternates: {
-    canonical: 'https://stazhkova.com',
+    canonical: 'https://stazhkova.com/es',
     languages: {
       en: 'https://stazhkova.com',
       ru: 'https://stazhkova.com/ru',
@@ -27,33 +27,33 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Elena Stazhkova | Licensed Miami Real Estate Agent & Investment Advisory',
+    title: 'Elena Stazhkova | Agente Inmobiliaria en Miami y Sur de Florida',
     description:
-      'Find your dream home or high-yield investment property in South Florida. Expert local guidance in Sunny Isles, Aventura, and Miami.',
-    url: 'https://stazhkova.com',
+      'Inversiones inmobiliarias, casas de lujo y condominios en Miami, Sunny Isles Beach y Aventura. Asesoría integral. Licencia #3352133.',
+    url: 'https://stazhkova.com/es',
     siteName: 'Elena Stazhkova Real Estate',
-    locale: 'en_US',
+    locale: 'es_ES',
     type: 'website',
     images: [
       {
         url: 'https://stazhkova.com/images/elena.webp',
         width: 1200,
         height: 630,
-        alt: 'Elena Stazhkova - Real Estate Agent Miami',
+        alt: 'Elena Stazhkova - Agente de Bienes Raíces en Miami',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Elena Stazhkova | Miami Real Estate Agent',
+    title: 'Elena Stazhkova | Bienes Raíces en Miami',
     description:
-      'Luxury and investment properties in South Florida. Licensed realtor Elena Stazhkova.',
+      'Compra de condominios y casas en Miami y el sur de Florida. Licencia #3352133.',
     images: ['https://stazhkova.com/images/elena.webp'],
   },
 };
 
-export default async function HomePage() {
-  const lang = 'en';
+export default async function SpanishHomePage() {
+  const lang = 'es';
   const content = getSiteContent(lang);
   const reviews = getAllReviews(false);
   const guides = getGuides(lang);
@@ -69,9 +69,9 @@ export default async function HomePage() {
         <AboutSection data={content.about_elena} />
         <WhatNext data={content.what_next} />
         <GuidesPreview guides={guides} lang={lang} />
+        <HomeFaqSchema lang={lang} />
       </main>
       <QuickBar lang={lang} />
-      <HomeFaqSchema lang={lang} />
       <Footer lang={lang} />
     </>
   );

@@ -14,11 +14,11 @@ import HomeFaqSchema from '@/components/HomeFaqSchema';
 import { getSiteContent, getAllReviews, getGuides } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'Elena Stazhkova | Agente Inmobiliaria en Miami | Bienes Raíces Florida',
+  title: 'Елена Стажкова | Риелтор в Майами и Южной Флориде | Подбор недвижимости',
   description:
-    'Encuentre la casa de sus sueños en el sur de Florida con Elena Stazhkova. Miami, Sunny Isles Beach, Aventura. Licencia de Florida #3352133.',
+    'Лицензированный агент по недвижимости в Майами Елена Стажкова. 15+ лет опыта в инвестициях. Покупка квартир и домов в Sunny Isles Beach, Aventura, Brickell. Лицензия #3352133.',
   alternates: {
-    canonical: 'https://stazhkova.com/es',
+    canonical: 'https://stazhkova.com/ru',
     languages: {
       en: 'https://stazhkova.com',
       ru: 'https://stazhkova.com/ru',
@@ -27,33 +27,33 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Elena Stazhkova | Agente Inmobiliaria en Miami y Sur de Florida',
+    title: 'Елена Стажкова | Лицензированный риелтор в Майами и Южной Флориде',
     description:
-      'Inversiones inmobiliarias, casas de lujo y condominios en Miami, Sunny Isles Beach y Aventura. Asesoría integral. Licencia #3352133.',
-    url: 'https://stazhkova.com/es',
+      'Инвестиции и покупка квартир и домов в Майами, Sunny Isles Beach, Aventura. Полное сопровождение сделки и ипотека. Лицензия #3352133.',
+    url: 'https://stazhkova.com/ru',
     siteName: 'Elena Stazhkova Real Estate',
-    locale: 'es_ES',
+    locale: 'ru_RU',
     type: 'website',
     images: [
       {
         url: 'https://stazhkova.com/images/elena.webp',
         width: 1200,
         height: 630,
-        alt: 'Elena Stazhkova - Agente de Bienes Raíces en Miami',
+        alt: 'Елена Стажкова — риелтор в Майами',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Elena Stazhkova | Bienes Raíces en Miami',
+    title: 'Елена Стажкова | Риелтор в Майами',
     description:
-      'Compra de condominios y casas en Miami y el sur de Florida. Licencia #3352133.',
+      'Покупка квартир и домов в Майами и Южной Флориде. Лицензированный риелтор #3352133.',
     images: ['https://stazhkova.com/images/elena.webp'],
   },
 };
 
-export default async function SpanishHomePage() {
-  const lang = 'es';
+export default async function RussianHomePage() {
+  const lang = 'ru';
   const content = getSiteContent(lang);
   const reviews = getAllReviews(false);
   const guides = getGuides(lang);
@@ -69,9 +69,9 @@ export default async function SpanishHomePage() {
         <AboutSection data={content.about_elena} />
         <WhatNext data={content.what_next} />
         <GuidesPreview guides={guides} lang={lang} />
+        <HomeFaqSchema lang={lang} />
       </main>
       <QuickBar lang={lang} />
-      <HomeFaqSchema lang={lang} />
       <Footer lang={lang} />
     </>
   );
