@@ -25,11 +25,6 @@ export default function Footer({ lang }: FooterProps) {
     url: 'https://stazhkova.com',
     telephone: '+1-347-515-4087',
     email: 'elena@stazhkova.com',
-    parentOrganization: {
-      '@type': 'RealEstateAgency',
-      name: 'Big Data Realty',
-      url: 'https://bigdatarealty.com/',
-    },
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Aventura',
@@ -245,7 +240,7 @@ export default function Footer({ lang }: FooterProps) {
         {/* Copyright Centered */}
         <div className="pt-2 text-center text-xs text-gray-400">
           <p>
-            Copyright 2025-2026 | Big Data Realty. All Rights Reserved | Made by{' '}
+            Copyright 2025-2026 | Elena Stazhkova Real Estate. All Rights Reserved | Made by{' '}
             <a
               href="https://fewhands.com/"
               target="_blank"

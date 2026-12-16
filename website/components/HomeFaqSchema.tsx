@@ -42,7 +42,7 @@ const FAQ_DATA: Record<'en' | 'ru' | 'es', { q: string; a: string }[]> = {
     },
     {
       q: 'Which areas of South Florida does Elena Stazhkova serve?',
-      a: 'Licensed Florida realtor Elena Stazhkova (License #3352133, Big Data Realty) serves Miami, Sunny Isles Beach, Aventura, Brickell, Hallandale Beach, Hollywood, and Fort Lauderdale, assisting buyers and investors in English, Russian, and Spanish.',
+      a: 'Licensed Florida realtor Elena Stazhkova (License #3352133) serves Miami, Sunny Isles Beach, Aventura, Brickell, Hallandale Beach, Hollywood, and Fort Lauderdale, assisting buyers and investors in English, Russian, and Spanish.',
     },
   ],
   ru: [
@@ -60,7 +60,7 @@ const FAQ_DATA: Record<'en' | 'ru' | 'es', { q: string; a: string }[]> = {
     },
     {
       q: 'В каких районах Южной Флориды работает риелтор Елена Стажкова?',
-      a: 'Лицензированный риелтор Флориды Елена Стажкова (лицензия #3352133, Big Data Realty) работает в Майами, Sunny Isles Beach, Aventura, Brickell, Hallandale Beach, Hollywood и Fort Lauderdale, сопровождая сделки на русском, английском и испанском языках.',
+      a: 'Лицензированный риелтор Флориды Елена Стажкова (лицензия #3352133) работает в Майами, Sunny Isles Beach, Aventura, Brickell, Hallandale Beach, Hollywood и Fort Lauderdale, сопровождая сделки на русском, английском и испанском языках.',
     },
   ],
   es: [
@@ -78,7 +78,7 @@ const FAQ_DATA: Record<'en' | 'ru' | 'es', { q: string; a: string }[]> = {
     },
     {
       q: '¿En qué zonas del sur de Florida trabaja la agente inmobiliaria Elena Stazhkova?',
-      a: 'La agente licenciada en Florida Elena Stazhkova (Licencia #3352133, Big Data Realty) atiende Miami, Sunny Isles Beach, Aventura, Brickell, Hallandale Beach, Hollywood y Fort Lauderdale en español, inglés y ruso.',
+      a: 'La agente licenciada en Florida Elena Stazhkova (Licencia #3352133) atiende Miami, Sunny Isles Beach, Aventura, Brickell, Hallandale Beach, Hollywood y Fort Lauderdale en español, inglés y ruso.',
     },
   ],
 };

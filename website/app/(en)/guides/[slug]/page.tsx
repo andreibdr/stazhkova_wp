@@ -100,8 +100,8 @@ export default async function GuideArticlePage({ params }: Props) {
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Big Data Realty',
-      url: 'https://bigdatarealty.com',
+      name: 'Elena Stazhkova Real Estate',
+      url: baseUrl,
       logo: {
         '@type': 'ImageObject',
         url: `${baseUrl}/images/logo_dark_transparent.webp`,
